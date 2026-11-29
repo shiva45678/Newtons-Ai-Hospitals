@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="Newtons Hospitals — No.1 AI Hospitals led by Dr. Shiva Kolli.">
-<title>Newtons Hospitals | No.1 AI Hospitals</title>
+<meta name="description" content="Newtons Hospitals — No.1 Ai & Hospitals led by Dr. Shiva Kolli.">
+<title>Newtons Hospitals | No.1 Ai &amp; Hospitals</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -403,12 +403,12 @@ section{padding:80px 0;position:relative;z-index:2;}
 /* BRANCHES */
 .loc-status{font-size:.84rem;color:var(--txt2);text-align:center;margin-bottom:36px;display:flex;align-items:center;justify-content:center;gap:8px;}
 .loc-status i{color:var(--accent);}
-.branches-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.branches-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;}
 .bcard {
   background: var(--surf);
   border: 1px solid var(--bdr);
   border-radius: 14px;
-  padding: 24px 20px;
+  padding: 22px 18px;
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -432,7 +432,7 @@ section{padding:80px 0;position:relative;z-index:2;}
 .bcard.nearest .n-badge { display: inline-block; }
 .bc-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
 .bc-icon { width: 42px; height: 42px; border-radius: 10px; background: rgba(37,99,235,.1); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
-.bc-name { font-size: 1.15rem; color: var(--txt); font-weight: 700; line-height: 1.25; }
+.bc-name { font-size: 1.08rem; color: var(--txt); font-weight: 700; line-height: 1.25; }
 .bc-addr { font-size: .8rem; color: var(--txt2); line-height: 1.5; }
 .bc-dist { display: flex; align-items: center; gap: 6px; font-size: .8rem; font-weight: 700; color: var(--accent); background: rgba(37,99,235,.08); padding: 5px 10px; border-radius: 6px; width: fit-content; }
 .bc-dir {
@@ -561,6 +561,9 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
 .reveal.in { opacity: 1; transform: translateY(0); }
 
 /* TABLET RESPONSIVE */
+@media(max-width:1150px){
+  .branches-grid{grid-template-columns:repeat(3,1fr);}
+}
 @media(max-width:1024px){
   .hero-inner{grid-template-columns:1fr;gap:40px;}
   .hero-visual{display:none;}
@@ -689,6 +692,7 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
 .d3{transition-delay:.15s;}
 .d4{transition-delay:.2s;}
 .d5{transition-delay:.25s;}
+.d6{transition-delay:.3s;}
 </style>
 </head>
 <body>
@@ -709,7 +713,7 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
   
   <a href="#hero" class="nav-item" onclick="closeMob()"><span>Home</span> <i class="fa-solid fa-chevron-right"></i></a>
   <a href="#about" class="nav-item" onclick="closeMob()"><span>About Us</span> <i class="fa-solid fa-chevron-right"></i></a>
-  <a href="#branches" class="nav-item" onclick="closeMob()"><span>4 Branches</span> <i class="fa-solid fa-chevron-right"></i></a>
+  <a href="#branches" class="nav-item" onclick="closeMob()"><span>5 Branches</span> <i class="fa-solid fa-chevron-right"></i></a>
   <a href="#ai-systems" class="nav-item" onclick="closeMob()"><span>AI Systems</span> <i class="fa-solid fa-chevron-right"></i></a>
   <a href="#testimonials" class="nav-item" onclick="closeMob()"><span>Reviews</span> <i class="fa-solid fa-chevron-right"></i></a>
   <a href="#contact" class="nav-item" onclick="closeMob()"><span>Contact</span> <i class="fa-solid fa-chevron-right"></i></a>
@@ -754,10 +758,10 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
         <div class="hero-badge reveal">
           <span class="badge-dot"><i class="fa-solid fa-hospital"></i></span>
           <span class="badge-pulse"></span>
-          4 Centers Open Across AP &amp; Telangana
+          5 Centers Open Across AP &amp; Telangana
         </div>
         <h1 class="hero-h1 reveal d1">Newtons Hospitals</h1>
-        <p class="hero-sub reveal d2">No.1 AI Hospitals</p>
+        <p class="hero-sub reveal d2">No.1 Ai &amp; Hospitals</p>
         <p class="hero-desc reveal d3">Led by <b>Dr. Shiva Kolli</b> — where clinical precision meets artificial intelligence. Faster diagnosis, smarter treatment, and genuine human care.</p>
         
         <div class="hero-action-box reveal d4">
@@ -843,11 +847,11 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
   <div class="wrap">
     <div class="center">
       <div class="eyebrow reveal">Regional Centers</div>
-      <h2 class="sec-title reveal d1">Our 4 Locations</h2>
+      <h2 class="sec-title reveal d1">Our 5 Locations</h2>
       <p class="loc-status reveal d2" id="location-status"><i class="fa-solid fa-location-crosshairs"></i> Detecting your nearest branch…</p>
     </div>
     <div class="branches-grid">
-      <!-- Nandigama -->
+      <!-- 1. Nandigama -->
       <div class="bcard reveal d2" id="branch-nandigama">
         <div class="bc-top">
           <div class="bc-icon"><i class="fa-solid fa-hospital-user"></i></div>
@@ -858,7 +862,7 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
         <div class="bc-dist" id="dist-nandigama"><i class="fa-solid fa-location-dot"></i> Calculating…</div>
         <a href="https://maps.app.goo.gl/KcXwc2S9wxxdP7L78" target="_blank" class="bc-dir"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
       </div>
-      <!-- Madhira -->
+      <!-- 2. Madhira -->
       <div class="bcard reveal d3" id="branch-madhira">
         <div class="bc-top">
           <div class="bc-icon"><i class="fa-solid fa-hospital"></i></div>
@@ -869,8 +873,19 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
         <div class="bc-dist" id="dist-madhira"><i class="fa-solid fa-location-dot"></i> Calculating…</div>
         <a href="https://maps.app.goo.gl/LqNdd9KyEroNP8iS7" target="_blank" class="bc-dir"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
       </div>
-      <!-- Jaggayyapeta -->
-      <div class="bcard reveal d4" id="branch-jaggayyapeta">
+      <!-- 3. Kanchikacherla -->
+      <div class="bcard reveal d4" id="branch-kanchikacherla">
+        <div class="bc-top">
+          <div class="bc-icon"><i class="fa-solid fa-hospital-user"></i></div>
+          <span class="n-badge">Closest to You ✦</span>
+        </div>
+        <div class="bc-name">Kanchikacherla Branch</div>
+        <div class="bc-addr">Newtons AI &amp; Hospitals,<br>Kanchikacherla, AP</div>
+        <div class="bc-dist" id="dist-kanchikacherla"><i class="fa-solid fa-location-dot"></i> Calculating…</div>
+        <a href="https://www.google.com/maps/search/Newtons+AI+%26+Hospitals+Kanchikacherla" target="_blank" class="bc-dir"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
+      </div>
+      <!-- 4. Jaggayyapeta -->
+      <div class="bcard reveal d5" id="branch-jaggayyapeta">
         <div class="bc-top">
           <div class="bc-icon"><i class="fa-solid fa-clinic-medical"></i></div>
           <span class="n-badge">Closest to You ✦</span>
@@ -880,8 +895,8 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
         <div class="bc-dist" id="dist-jaggayyapeta"><i class="fa-solid fa-location-dot"></i> Calculating…</div>
         <a href="https://www.google.com/maps/search/Newtons+Ai+Hospital+Jaggayyapeta" target="_blank" class="bc-dir"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
       </div>
-      <!-- Chandarlapadu -->
-      <div class="bcard reveal d5" id="branch-chandarlapadu">
+      <!-- 5. Chandarlapadu -->
+      <div class="bcard reveal d6" id="branch-chandarlapadu">
         <div class="bc-top">
           <div class="bc-icon"><i class="fa-solid fa-hospital"></i></div>
           <span class="n-badge">Closest to You ✦</span>
@@ -1017,7 +1032,7 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
     <div class="ft-grid">
       <div>
         <div class="ft-name">Newtons Hospitals</div>
-        <div class="ft-tag">No.1 AI Hospitals</div>
+        <div class="ft-tag">No.1 Ai &amp; Hospitals</div>
         <div class="ft-desc">Led by Dr. Shiva Kolli — revolutionizing healthcare through AI across Andhra Pradesh and Telangana.</div>
       </div>
       <div class="ft-col">
@@ -1065,6 +1080,7 @@ footer{background:var(--bg2);border-top:1px solid var(--bdr);padding:50px 0 calc
 const BRANCHES=[
   {id:'nandigama',name:'Nandigama',lat:16.7663,lon:80.2922,link:'https://maps.app.goo.gl/KcXwc2S9wxxdP7L78'},
   {id:'madhira',name:'Madhira',lat:17.0321,lon:80.3626,link:'https://maps.app.goo.gl/LqNdd9KyEroNP8iS7'},
+  {id:'kanchikacherla',name:'Kanchikacherla',lat:16.685609044818516,lon:80.38905752049456,link:'https://www.google.com/maps/search/Newtons+AI+%26+Hospitals+Kanchikacherla'},
   {id:'jaggayyapeta',name:'Jaggayyapeta',lat:16.8938,lon:80.1012,link:'https://www.google.com/maps/search/Newtons+Ai+Hospital+Jaggayyapeta'},
   {id:'chandarlapadu',name:'Chandarlapadu',lat:16.693951843121464,lon:80.20405008990028,link:'https://maps.app.goo.gl/njnDZRqQh569hovJ6'}
 ];
