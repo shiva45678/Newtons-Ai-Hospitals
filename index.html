@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Newtons Hospitals | 5 Centers in AP &amp; Telangana · HMS · Franchise · Doctor's AI</title>
+<title>Newtons Hospitals | Care · HMS · Franchise · Doctor's AI</title>
 <meta name="description" content="Newtons Hospitals led by Dr. Shiva Kolli — 5 hospital centers across AP & Telangana offering chronic & AI-guided care, plus Hospital HMS, turn-key franchises, and Doctor's AI App.">
 <meta name="keywords" content="Newtons Hospitals, Dr. Shiva Kolli, Nandigama, Madhira, Kanchikacherla, Jaggayyapeta, Chandarlapadu, Diabetes, CKD, Heart Failure, Hospital Management Software, HMS, Hospital Franchise, Doctor AI App">
 <meta name="author" content="Newtons Ai & Hospitals">
-<meta property="og:title" content="Newtons Hospitals | 5 Centers · HMS · Franchise · Doctor's AI">
+<meta property="og:title" content="Newtons Hospitals | Care · HMS · Franchise · Doctor's AI">
 <meta property="og:description" content="AI-guided hospital care across 5 centers in AP & Telangana led by Dr. Shiva Kolli — plus Hospital HMS, franchises, and Doctor's AI App.">
 <meta property="og:image" content="logo.png">
 <meta property="og:url" content="https://dr.newtons.in">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Newtons Ai & Hospitals">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Newtons Hospitals | 5 Centers · HMS · Franchise · Doctor's AI">
+<meta name="twitter:title" content="Newtons Hospitals | Care · HMS · Franchise · Doctor's AI">
 <meta name="twitter:description" content="5 hospital centers across AP & Telangana, plus Hospital HMS, turn-key franchises, and Doctor's AI App.">
 <meta name="twitter:image" content="logo.png">
 <link rel="icon" href="logo.png" type="image/png">
@@ -79,7 +79,6 @@
   --action-hv: #46806B;
   --ochre: #B58A4A;
   --slate: #5D7B87;
-  --oxide: #A85757;
   --header-bg: rgba(17, 18, 20, 0.96);
   --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
 }
@@ -99,7 +98,6 @@
   --action-hv: #3A705E;
   --ochre: #8C6429;
   --slate: #3E5D69;
-  --oxide: #8B3E3E;
   --header-bg: rgba(244, 244, 242, 0.96);
   --shadow: 0 6px 20px rgba(24, 26, 29, 0.08);
 }
@@ -111,7 +109,7 @@ body {
   background: var(--bg);
   color: var(--txt);
   overflow-x: hidden;
-  line-height: 1.6;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   letter-spacing: -0.01em;
   padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
@@ -121,8 +119,6 @@ a { text-decoration: none; color: inherit; }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
 .inline-link { color: var(--txt); font-weight: 600; border-bottom: 1px solid var(--bdr2); }
 .inline-link:hover { border-bottom-color: var(--txt); }
-.muted-link { color: var(--txt3); }
-.muted-link:hover { color: var(--txt2); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 ::selection { background: var(--accent); color: #fff; }
 ::-webkit-scrollbar { width: 6px; }
@@ -148,11 +144,6 @@ a { text-decoration: none; color: inherit; }
 }
 .logo-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .nav-logo-name { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.02em; }
-.nav-logo-tag {
-  font-size: 0.6rem; font-weight: 700; padding: 2px 6px;
-  background: var(--surf2); border: 1px solid var(--bdr); border-radius: 4px;
-  color: var(--txt2); text-transform: uppercase; letter-spacing: 0.04em;
-}
 .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
 .nav-links a {
   font-size: 0.86rem; font-weight: 500; color: var(--txt2);
@@ -206,6 +197,19 @@ a { text-decoration: none; color: inherit; }
   font-family: var(--mono); font-size: 0.65rem; text-transform: uppercase;
   letter-spacing: 0.1em; color: var(--txt3); padding: 14px 0 4px;
 }
+.m-theme-row {
+  width: 100%; margin-top: 12px; padding: 11px 12px;
+  border-radius: var(--r-sm); background: var(--surf); border: 1px solid var(--bdr);
+  color: var(--txt); font-family: var(--font); font-size: 0.88rem; font-weight: 500;
+  display: flex; align-items: center; justify-content: space-between; cursor: pointer;
+}
+.m-theme-row:hover { background: var(--surf2); border-color: var(--bdr2); }
+.m-theme-row > span { display: inline-flex; align-items: center; gap: 8px; }
+.m-theme-state {
+  font-family: var(--mono); font-size: 0.72rem; color: var(--txt2);
+  background: var(--surf2); border: 1px solid var(--bdr);
+  padding: 3px 8px; border-radius: 5px;
+}
 .m-actions { margin-top: auto; display: flex; flex-direction: column; gap: 8px; padding-top: 18px; }
 
 /* BUTTONS */
@@ -229,36 +233,23 @@ a { text-decoration: none; color: inherit; }
 
 /* HERO */
 #hero { padding: 106px 0 58px; }
-.hero-inner { display: grid; grid-template-columns: 1fr 390px; gap: 52px; align-items: center; }
-.hero-badge {
-  display: inline-flex; align-items: center; gap: 8px;
-  background: var(--surf); border: 1px solid var(--bdr); border-radius: 999px;
-  padding: 5px 13px; font-size: 0.74rem; font-weight: 600; color: var(--txt2);
-  margin-bottom: 18px;
-}
-.badge-dot { width: 7px; height: 7px; background: var(--action); border-radius: 50%; }
+.hero-inner { display: grid; grid-template-columns: 1fr 360px; gap: 52px; align-items: center; }
 .hero-h1 {
-  font-size: clamp(2.15rem, 5vw, 3.4rem); line-height: 1.1;
-  letter-spacing: -0.035em; margin-bottom: 8px; font-weight: 800;
+  font-size: clamp(2.15rem, 5vw, 3.35rem); line-height: 1.08;
+  letter-spacing: -0.035em; margin-bottom: 12px; font-weight: 800;
 }
-.hero-sub {
-  font-size: 0.78rem; font-weight: 700; color: var(--txt3);
-  letter-spacing: 0.13em; text-transform: uppercase; margin-bottom: 14px;
-}
-.hero-desc { font-size: 1rem; color: var(--txt2); max-width: 540px; margin-bottom: 24px; }
+.hero-desc { font-size: 1rem; color: var(--txt2); max-width: 480px; margin-bottom: 24px; }
 .hero-action-box { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
 .hero-sub-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .hero-links {
   display: flex; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 24px;
   font-size: 0.82rem; color: var(--txt2);
 }
-.hero-links a, .hero-links button {
-  background: none; border: none; padding: 0; font-family: inherit; font-size: inherit;
-  color: inherit; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+.hero-links a {
+  display: inline-flex; align-items: center; gap: 6px;
   border-bottom: 1px solid transparent;
 }
-.hero-links a:hover, .hero-links button:hover { color: var(--txt); border-bottom-color: var(--bdr2); }
-.hero-links a.subtle { color: var(--txt3); font-size: 0.78rem; }
+.hero-links a:hover { color: var(--txt); border-bottom-color: var(--bdr2); }
 .hero-stats {
   display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
   background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
@@ -274,7 +265,7 @@ a { text-decoration: none; color: inherit; }
   padding: 24px; box-shadow: var(--shadow);
 }
 .hv-title { font-family: var(--mono); font-size: 0.68rem; font-weight: 600; color: var(--txt3); text-transform: uppercase; letter-spacing: 0.08em; }
-.hv-big { display: block; font-size: 2.55rem; font-weight: 800; line-height: 1.1; margin: 10px 0 18px; letter-spacing: -0.03em; }
+.hv-big { display: block; font-size: 2.3rem; font-weight: 800; line-height: 1.1; margin: 10px 0 18px; letter-spacing: -0.03em; }
 .hv-bar-group { display: flex; flex-direction: column; gap: 12px; margin-bottom: 18px; }
 .hv-bar-row { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 600; color: var(--txt2); margin-bottom: 4px; }
 .hv-bar-track { height: 6px; background: var(--surf2); border: 1px solid var(--bdr); border-radius: 4px; overflow: hidden; }
@@ -287,16 +278,15 @@ a { text-decoration: none; color: inherit; }
 .hv-meta span { display: flex; align-items: center; gap: 6px; }
 
 /* SECTIONS */
-section { padding: 68px 0; }
+section { padding: 64px 0; }
 .alt-bg { background: var(--bg2); border-top: 1px solid var(--bdr); border-bottom: 1px solid var(--bdr); }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: var(--mono); font-size: 0.68rem; font-weight: 600;
-  letter-spacing: 0.14em; text-transform: uppercase; color: var(--txt3); margin-bottom: 10px;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--txt3); margin-bottom: 8px;
 }
-.eyebrow::before { content: ''; width: 16px; height: 2px; background: var(--bdr2); }
-.sec-title { font-size: clamp(1.65rem, 3.6vw, 2.25rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 12px; }
-.sec-desc { font-size: 0.94rem; color: var(--txt2); max-width: 580px; }
+.eyebrow::before { content: ''; width: 14px; height: 2px; background: var(--bdr2); }
+.sec-title { font-size: clamp(1.6rem, 3.4vw, 2.15rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 8px; }
 .center { text-align: center; display: flex; flex-direction: column; align-items: center; }
 
 /* ICONS */
@@ -312,7 +302,7 @@ section { padding: 68px 0; }
 /* BRANCHES */
 .loc-bar {
   display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
-  margin: 24px 0 18px;
+  margin: 22px 0 16px;
 }
 .loc-status { font-size: 0.84rem; color: var(--txt2); display: flex; align-items: center; gap: 7px; }
 .branches-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
@@ -332,7 +322,7 @@ section { padding: 68px 0; }
 }
 .bcard.nearest .n-badge { display: inline-block; }
 .bc-name { font-size: 0.96rem; font-weight: 700; line-height: 1.25; }
-.bc-addr { font-size: 0.77rem; color: var(--txt2); line-height: 1.48; }
+.bc-addr { font-size: 0.77rem; color: var(--txt2); line-height: 1.45; }
 .bc-dist {
   font-family: var(--mono); font-size: 0.72rem; color: var(--txt);
   background: var(--surf2); border: 1px solid var(--bdr);
@@ -342,7 +332,7 @@ section { padding: 68px 0; }
 .bc-actions { display: grid; grid-template-columns: 1fr auto; gap: 6px; margin-top: auto; }
 
 /* SPECIALTIES */
-.spec-layout { display: grid; grid-template-columns: 0.78fr 1.22fr; gap: 36px; align-items: start; margin-top: 32px; }
+.spec-layout { display: grid; grid-template-columns: 0.78fr 1.22fr; gap: 32px; align-items: start; margin-top: 28px; }
 .spec-index { border-top: 1px solid var(--bdr); }
 .spec-btn {
   width: 100%; display: flex; align-items: center; justify-content: space-between;
@@ -356,30 +346,27 @@ section { padding: 68px 0; }
   border-bottom-color: var(--accent);
 }
 .spec-panel-card {
-  background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md); padding: 26px;
+  background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md); padding: 24px;
 }
-.spec-panel-title { font-size: clamp(1.35rem, 2.2vw, 1.75rem); margin: 4px 0 8px; font-weight: 800; }
-.spec-panel-desc { font-size: 0.9rem; color: var(--txt2); margin-bottom: 18px; }
+.spec-panel-title { font-size: clamp(1.3rem, 2.2vw, 1.65rem); margin: 4px 0 8px; font-weight: 800; }
+.spec-panel-desc { font-size: 0.9rem; color: var(--txt2); margin-bottom: 16px; }
 .focus-grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px;
-  padding: 16px 0; border-top: 1px solid var(--bdr); border-bottom: 1px solid var(--bdr);
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px;
+  padding: 14px 0; border-top: 1px solid var(--bdr); border-bottom: 1px solid var(--bdr);
   margin-bottom: 16px;
 }
 .focus-item strong { display: block; font-size: 0.85rem; margin-bottom: 2px; }
-.focus-item span { display: block; font-size: 0.79rem; color: var(--txt2); line-height: 1.45; }
-.spec-panel-foot {
-  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
-  font-size: 0.8rem; color: var(--txt2);
-}
+.focus-item span { display: block; font-size: 0.79rem; color: var(--txt2); line-height: 1.4; }
+.spec-panel-foot { display: flex; justify-content: flex-end; }
 
 /* TESTIMONIALS */
-.testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 32px; }
+.testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
 .tcard {
   background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
   padding: 20px; display: flex; flex-direction: column; gap: 12px;
 }
 .stars { color: var(--ochre); font-size: 0.85rem; letter-spacing: 2px; }
-.tcard-text { font-size: 0.86rem; color: var(--txt2); line-height: 1.6; flex: 1; font-style: italic; }
+.tcard-text { font-size: 0.87rem; color: var(--txt2); line-height: 1.55; flex: 1; font-style: italic; }
 .tcard-author { display: flex; align-items: center; gap: 10px; padding-top: 12px; border-top: 1px solid var(--bdr); }
 .tav {
   width: 32px; height: 32px; border-radius: 50%;
@@ -389,8 +376,8 @@ section { padding: 68px 0; }
 .tav-name { font-size: 0.82rem; font-weight: 700; }
 .tav-city { font-size: 0.7rem; color: var(--txt3); }
 
-/* PRODUCTS + WORKFLOW */
-.split-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 32px; }
+/* PRODUCTS */
+.split-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
 .split-card {
   background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
   padding: 22px; display: flex; flex-direction: column;
@@ -409,45 +396,16 @@ section { padding: 68px 0; }
 }
 .split-card.featured .badge { background: var(--accent); color: #fff; border-color: var(--accent); }
 .split-card h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 4px; }
-.sub-head { font-size: 0.84rem; color: var(--txt2); margin-bottom: 14px; min-height: 2.6rem; }
+.sub-head { font-size: 0.84rem; color: var(--txt2); margin-bottom: 14px; }
 .feature-list { list-style: none; margin-bottom: 18px; flex-grow: 1; }
 .feature-list li {
   display: flex; align-items: baseline; gap: 8px;
-  margin-bottom: 7px; font-size: 0.82rem; color: var(--txt2); line-height: 1.45;
+  margin-bottom: 7px; font-size: 0.83rem; color: var(--txt2);
 }
-.feature-list li strong { color: var(--txt); font-weight: 600; }
 .feature-list li i { font-size: 0.7rem; color: var(--action); flex-shrink: 0; }
 .cms-note { margin-top: 16px; text-align: center; font-size: 0.8rem; color: var(--txt3); }
 .cms-note a { color: var(--txt2); font-weight: 600; border-bottom: 1px solid var(--bdr); }
 .cms-note a:hover { color: var(--txt); border-bottom-color: var(--bdr2); }
-
-/* WORKFLOW TABS */
-.workflow-box { margin-top: 38px; }
-.tab-nav {
-  display: flex; justify-content: center; margin: 0 auto 18px;
-  background: var(--surf2); padding: 4px; border-radius: var(--r-sm);
-  width: fit-content; border: 1px solid var(--bdr);
-}
-.tab-btn {
-  background: transparent; color: var(--txt2); border: none;
-  padding: 8px 16px; border-radius: 6px; font-weight: 600; font-size: 0.84rem;
-  cursor: pointer; font-family: var(--font);
-}
-.tab-btn.active { background: var(--surf); color: var(--txt); border: 1px solid var(--bdr); }
-.tab-panel { display: none; }
-.tab-panel.active { display: block; }
-.step-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.step-card {
-  background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md); padding: 18px;
-}
-.step-card h4 { font-size: 0.94rem; margin-bottom: 6px; display: flex; align-items: center; gap: 9px; }
-.step-num {
-  width: 22px; height: 22px; border-radius: 5px; flex-shrink: 0;
-  background: var(--surf2); border: 1px solid var(--bdr);
-  display: inline-flex; align-items: center; justify-content: center;
-  font-family: var(--mono); font-size: 0.72rem; font-weight: 600;
-}
-.step-card p { font-size: 0.82rem; color: var(--txt2); }
 
 /* DOWNLOAD ROW */
 .dl-row { margin-top: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -460,7 +418,7 @@ section { padding: 68px 0; }
 .dl-info p { font-size: 0.76rem; color: var(--txt2); }
 
 /* PRICING */
-.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 32px; }
+.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 28px; }
 .price-card {
   background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
   padding: 24px; display: flex; flex-direction: column;
@@ -468,7 +426,7 @@ section { padding: 68px 0; }
 .price-card.gold { border-top: 2px solid var(--ochre); }
 .price-card.featured { border-top: 2px solid var(--accent); }
 .price-card h3 { font-size: 1.05rem; margin-bottom: 3px; }
-.price-desc { font-size: 0.82rem; color: var(--txt2); margin-bottom: 16px; }
+.price-desc { font-size: 0.82rem; color: var(--txt2); margin-bottom: 14px; }
 .price-row { display: flex; align-items: baseline; gap: 5px; margin-bottom: 4px; }
 .price-amount { font-family: var(--mono); font-size: 2rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
 .price-period { font-size: 0.82rem; color: var(--txt2); }
@@ -481,51 +439,30 @@ section { padding: 68px 0; }
 .price-features { list-style: none; margin-bottom: 20px; flex-grow: 1; }
 .price-features li {
   display: flex; align-items: center; gap: 8px;
-  font-size: 0.82rem; color: var(--txt2); margin-bottom: 7px;
+  font-size: 0.83rem; color: var(--txt2); margin-bottom: 7px;
 }
 .price-features li i { font-size: 0.72rem; color: var(--action); }
 
 /* ABOUT */
-.about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: start; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
 .doctor-quote {
-  margin-top: 18px; padding: 14px 16px;
+  margin-top: 16px; padding: 14px 16px;
   background: var(--surf); border-left: 3px solid var(--accent);
   border-radius: 0 var(--r-sm) var(--r-sm) 0;
-  font-size: 0.9rem; color: var(--txt2); font-style: italic;
+  font-size: 0.92rem; color: var(--txt2); font-style: italic;
 }
 .doctor-quote cite { display: block; margin-top: 6px; font-style: normal; font-size: 0.78rem; font-weight: 600; color: var(--txt); }
-.afl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 22px; }
+.afl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .afl-item {
-  display: flex; align-items: flex-start; gap: 12px; padding: 14px;
+  display: flex; align-items: center; gap: 12px; padding: 15px 14px;
   background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
 }
-.afl-item h4 { font-size: 0.86rem; font-weight: 700; margin-bottom: 2px; }
-.afl-item p { font-size: 0.77rem; color: var(--txt2); line-height: 1.48; }
-.met-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.met-tile {
-  background: var(--surf); border: 1px solid var(--bdr);
-  border-top: 2px solid var(--bdr2); border-radius: var(--r-md); padding: 22px 18px;
-}
-.met-tile:first-child { border-top-color: var(--action); }
-.met-tile:nth-child(2) { border-top-color: var(--accent); }
-.met-num { font-size: 1.85rem; font-weight: 800; display: block; line-height: 1.1; margin-bottom: 5px; letter-spacing: -0.03em; }
-.met-lbl { font-size: 0.68rem; font-weight: 700; color: var(--txt3); text-transform: uppercase; letter-spacing: 0.06em; }
-.eco-strip {
-  margin-top: 12px; padding: 14px;
-  background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
-  display: flex; flex-wrap: wrap; gap: 8px;
-}
-.eco-chip {
-  font-size: 0.76rem; font-weight: 500; color: var(--txt2);
-  background: var(--surf2); border: 1px solid var(--bdr);
-  border-radius: 6px; padding: 5px 10px;
-  display: inline-flex; align-items: center; gap: 6px;
-}
-.eco-chip:hover { color: var(--txt); border-color: var(--bdr2); }
+.afl-item h4 { font-size: 0.86rem; font-weight: 700; }
+.afl-item p { font-size: 0.76rem; color: var(--txt2); }
 
-/* CONTACT & FRANCHISE */
-.contact-grid { display: grid; grid-template-columns: 1fr 410px; gap: 48px; align-items: start; }
-.ci-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 22px; }
+/* CONTACT */
+.contact-grid { display: grid; grid-template-columns: 1fr 370px; gap: 44px; align-items: center; }
+.ci-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 18px; }
 .ci-item {
   display: flex; align-items: center; gap: 12px; padding: 12px 14px;
   background: var(--surf); border: 1px solid var(--bdr); border-radius: var(--r-md);
@@ -533,31 +470,22 @@ section { padding: 68px 0; }
 a.ci-item:hover { border-color: var(--bdr2); }
 .ci-item h5 { font-family: var(--mono); font-size: 0.62rem; font-weight: 600; color: var(--txt3); text-transform: uppercase; letter-spacing: 0.08em; }
 .ci-item p { font-size: 0.83rem; font-weight: 600; word-break: break-word; }
-.franchise-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-.franchise-tags span {
-  font-size: 0.78rem; color: var(--txt2);
-  background: var(--surf); border: 1px solid var(--bdr); border-radius: 6px; padding: 5px 10px;
-  display: inline-flex; align-items: center; gap: 6px;
-}
-.franchise-tags i { color: var(--action); font-size: 0.72rem; }
 .c-panel {
   background: var(--surf); border: 1px solid var(--bdr);
   border-top: 3px solid var(--action); border-radius: var(--r-lg);
-  padding: 26px; box-shadow: var(--shadow);
+  padding: 24px; box-shadow: var(--shadow);
 }
-.c-panel h3 { font-size: 1.25rem; margin-bottom: 6px; }
-.c-panel > p { font-size: 0.84rem; color: var(--txt2); margin-bottom: 18px; }
+.c-panel h3 { font-size: 1.15rem; margin-bottom: 14px; }
 .cp-btns { display: flex; flex-direction: column; gap: 9px; }
 
 /* FOOTER */
 footer {
   background: var(--bg); border-top: 1px solid var(--bdr);
-  padding: 44px 0 calc(20px + env(safe-area-inset-bottom, 0px));
+  padding: 40px 0 calc(20px + env(safe-area-inset-bottom, 0px));
 }
-.ft-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 36px; padding-bottom: 28px; }
-.ft-name { font-size: 1.05rem; font-weight: 700; margin-bottom: 2px; }
-.ft-tag { font-family: var(--mono); font-size: 0.62rem; color: var(--txt3); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px; }
-.ft-desc { font-size: 0.8rem; color: var(--txt2); max-width: 310px; }
+.ft-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 36px; padding-bottom: 24px; }
+.ft-name { font-size: 1.05rem; font-weight: 700; margin-bottom: 4px; }
+.ft-desc { font-size: 0.82rem; color: var(--txt2); max-width: 280px; }
 .ft-col h5 { font-family: var(--mono); font-size: 0.64rem; color: var(--txt3); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px; }
 .ft-col a { display: block; font-size: 0.82rem; color: var(--txt2); padding: 3px 0; }
 .ft-col a:hover { color: var(--txt); }
@@ -623,22 +551,19 @@ footer {
   .hero-inner { grid-template-columns: 1fr; gap: 32px; }
   .hero-visual { display: none; }
   .about-grid, .contact-grid, .spec-layout { grid-template-columns: 1fr; gap: 28px; }
-  .split-grid, .pricing-grid, .testi-grid, .step-grid, .branches-grid { grid-template-columns: 1fr 1fr; }
+  .split-grid, .pricing-grid, .testi-grid, .branches-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 768px) {
   .mobile-bottom-dock { display: block; }
   .wrap { padding: 0 18px; }
-  section { padding: 50px 0; }
-  .nav-links, .nav-cta { display: none; }
+  section { padding: 48px 0; }
+  .nav-links, .nav-cta, .desktop-only { display: none; }
   .menu-toggle { display: flex; }
   .nav-container { padding: 0 16px; height: 58px; }
   #hero { padding: 78px 0 36px; }
   .hero-stats { grid-template-columns: repeat(2, 1fr); }
   .afl, .dl-row, .ci-list, .focus-grid, .modal-actions { grid-template-columns: 1fr; }
-  .split-grid, .pricing-grid, .testi-grid, .step-grid, .branches-grid, .ft-grid { grid-template-columns: 1fr; }
-  .sub-head { min-height: auto; }
-  .tab-nav { width: 100%; }
-  .tab-btn { flex: 1; padding: 8px 6px; font-size: 0.78rem; }
+  .split-grid, .pricing-grid, .testi-grid, .branches-grid, .ft-grid { grid-template-columns: 1fr; }
   .dl-card { flex-direction: column; align-items: stretch; }
   .ft-bottom { flex-direction: column; text-align: center; }
   .field input, .field select, .field textarea { font-size: 1rem; }
@@ -665,21 +590,23 @@ footer {
     </div>
     <button class="icon-btn" id="mobileClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
   </div>
-  <div class="m-sep">Patient &amp; Hospital Care</div>
-  <a href="#branches" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-location-dot"></i> 5 Locations</a>
+  <div class="m-sep">Sections</div>
+  <a href="#branches" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-location-dot"></i> Locations</a>
   <a href="#specialties" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-notes-medical"></i> Specialties</a>
-  <a href="#testimonials" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-star"></i> Patient Stories</a>
-  <a href="#products" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-cubes"></i> HMS · Franchise · App</a>
+  <a href="#products" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-cubes"></i> Products</a>
   <a href="#pricing" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-tag"></i> Pricing</a>
-  <a href="#contact" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-phone"></i> Contact &amp; Franchise</a>
-  <div class="m-sep">Platforms</div>
-  <a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer" class="nav-item"><i class="fa-solid fa-house-medical"></i> Newtons Hospitals</a>
-  <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="nav-item"><i class="fa-solid fa-hospital"></i> Hospital Software (HMS)</a>
-  <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="nav-item"><i class="fa-solid fa-store"></i> Hospital Franchise</a>
-  <a href="https://app.newtons.in" target="_blank" rel="noopener noreferrer" class="nav-item"><i class="fa-solid fa-user-doctor"></i> Doctor's AI App</a>
-  <a href="https://consents.newtons.in" target="_blank" rel="noopener noreferrer" class="nav-item subtle"><i class="fa-solid fa-file-signature"></i> Consent Forms</a>
-  <a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer" class="nav-item subtle"><i class="fa-solid fa-graduation-cap"></i> NeetPG/SS</a>
+  <a href="#about" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-circle-info"></i> About</a>
+  <a href="#contact" class="nav-item" onclick="closeMob()"><i class="fa-solid fa-phone"></i> Contact</a>
+  <div class="m-sep">More Tools</div>
+  <a href="https://consents.newtons.in" target="_blank" rel="noopener noreferrer" class="nav-item subtle"><i class="fa-solid fa-file-signature"></i> Consents</a>
+  <a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer" class="nav-item subtle"><i class="fa-solid fa-graduation-cap"></i> NEET PG/SS</a>
   <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer" class="nav-item subtle"><i class="fa-solid fa-laptop-medical"></i> Clinic CMS</a>
+
+  <button type="button" class="m-theme-row" data-theme-toggle aria-label="Toggle dark/light theme">
+    <span><i class="fa-solid fa-circle-half-stroke"></i> Appearance</span>
+    <span class="m-theme-state"><i class="fa-solid fa-moon" data-theme-icon></i> <span data-theme-label>Dark</span></span>
+  </button>
+
   <div class="m-actions">
     <button type="button" class="btn btn-action btn-full" onclick="bookWhatsApp();closeMob()"><i class="fa-brands fa-whatsapp"></i> Book on WhatsApp</button>
     <a href="tel:+916363111328" class="btn btn-ghost btn-full"><i class="fa-solid fa-phone ic-action"></i> +91 63631 11328</a>
@@ -692,19 +619,18 @@ footer {
     <a href="#hero" class="nav-logo">
       <div class="logo-img"><img src="logo.png" alt="Newtons Hospitals"></div>
       <span class="nav-logo-name">Newtons Hospitals</span>
-      <span class="nav-logo-tag">5 Centers</span>
     </a>
     <ul class="nav-links">
       <li><a href="#branches">Locations</a></li>
       <li><a href="#specialties">Specialties</a></li>
-      <li><a href="#products">HMS &amp; Franchise</a></li>
+      <li><a href="#products">Products</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-right">
-      <button class="icon-btn" id="themeBtn" title="Toggle Graphite / Granite theme" aria-label="Toggle dark/light theme"><i class="fa-solid fa-moon"></i></button>
-      <button type="button" class="nav-cta" onclick="bookWhatsApp()"><i class="fa-brands fa-whatsapp"></i> Book Visit</button>
+      <button class="icon-btn desktop-only" data-theme-toggle title="Toggle theme" aria-label="Toggle dark/light theme"><i class="fa-solid fa-moon" data-theme-icon></i></button>
+      <button type="button" class="nav-cta" onclick="bookWhatsApp()"><i class="fa-brands fa-whatsapp"></i> Book</button>
       <button class="menu-toggle icon-btn" id="menuToggle" aria-label="Open mobile menu"><i class="fa-solid fa-bars"></i></button>
     </div>
   </div>
@@ -716,25 +642,20 @@ footer {
   <div class="wrap">
     <div class="hero-inner">
       <div>
-        <div class="hero-badge"><span class="badge-dot"></span> 5 Centers Open Across AP &amp; Telangana</div>
         <h1 class="hero-h1">Newtons Hospitals</h1>
-        <p class="hero-sub">5 Hospital Centers · HMS · Franchise · Doctor's AI · Dr. Shiva Kolli</p>
-        <p class="hero-desc">AI-guided chronic &amp; specialty care led by <b>Dr. Shiva Kolli</b> across 5 centers—plus automatic Hospital HMS, turn-key franchises, and our Doctor's AI App.</p>
+        <p class="hero-desc">AI-guided chronic &amp; specialty care led by <b>Dr. Shiva Kolli</b>.</p>
 
         <div class="hero-action-box">
-          <button type="button" class="btn btn-action" id="main-visit-btn" onclick="visitNearest()"><i class="fa-solid fa-diamond-turn-right"></i> Visit Nearest Hospital Branch</button>
+          <button type="button" class="btn btn-action" id="main-visit-btn" onclick="visitNearest()"><i class="fa-solid fa-diamond-turn-right"></i> Visit Nearest Branch</button>
           <div class="hero-sub-grid">
             <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-solid fa-hospital"></i> Hospital HMS</a>
-            <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-solid fa-store"></i> Hospital Franchise</a>
+            <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fa-solid fa-store"></i> Franchise</a>
           </div>
         </div>
 
         <div class="hero-links">
-          <button type="button" onclick="bookWhatsApp()"><i class="fa-brands fa-whatsapp ic-action"></i> Book on WhatsApp</button>
           <a href="https://app.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-user-doctor"></i> Doctor's AI App</a>
-          <a href="https://androidapps.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google-play"></i> Android App</a>
-          <a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer" class="subtle">NeetPG/SS</a>
-          <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer" class="subtle">Clinic CMS</a>
+          <a href="https://androidapps.newtons.in" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-google-play"></i> Google Play</a>
         </div>
 
         <div class="hero-stats">
@@ -747,8 +668,8 @@ footer {
 
       <div class="hero-visual">
         <div class="hv-main">
-          <span class="hv-title">AI Diagnosis Accuracy</span>
-          <span class="hv-big">95.3%</span>
+          <span class="hv-title">Specialty Precision</span>
+          <span class="hv-big">3× Faster Dx</span>
           <div class="hv-bar-group">
             <div>
               <div class="hv-bar-row"><span>Cardiology</span><span>97%</span></div>
@@ -760,10 +681,8 @@ footer {
             </div>
           </div>
           <div class="hv-meta">
-            <span><i class="fa-solid fa-crown ic-ochre"></i> Gold: ₹100/mo</span>
-            <span><i class="fa-solid fa-shield-halved ic-action"></i> Private &amp; Secure</span>
-            <span><i class="fa-solid fa-bolt ic-slate"></i> 3× Faster Dx</span>
-            <span><i class="fa-solid fa-clock"></i> 24/7 AI Live</span>
+            <span><i class="fa-solid fa-shield-halved ic-action"></i> Private Records</span>
+            <span><i class="fa-solid fa-clock"></i> 24/7 Access</span>
           </div>
         </div>
       </div>
@@ -771,29 +690,27 @@ footer {
   </div>
 </section>
 
-<!-- #1 HOSPITALS: 5 LOCATIONS -->
+<!-- LOCATIONS -->
 <section id="branches" class="alt-bg">
   <div class="wrap">
     <div class="center">
-      <div class="eyebrow">Newtons Hospitals · AP &amp; Telangana</div>
-      <h2 class="sec-title">Our 5 Hospital Locations</h2>
-      <p class="sec-desc">4 centers in Andhra Pradesh (Nandigama main hub, Kanchikacherla, Jaggayyapeta, Chandarlapadu) and Madhira in Telangana.</p>
+      <div class="eyebrow">AP &amp; Telangana</div>
+      <h2 class="sec-title">Hospital Network</h2>
     </div>
     <div class="loc-bar">
-      <span class="loc-status" id="locStatus"><i class="fa-solid fa-location-crosshairs"></i> Detecting your nearest branch…</span>
+      <span class="loc-status" id="locStatus"><i class="fa-solid fa-location-crosshairs"></i> Detecting closest branch…</span>
       <button type="button" class="btn btn-outline btn-sm" id="locateBtn"><i class="fa-solid fa-location-crosshairs"></i> Find Nearest</button>
     </div>
     <div class="branches-grid" id="branchesGrid"></div>
   </div>
 </section>
 
-<!-- CLINICAL SPECIALTIES -->
+<!-- SPECIALTIES -->
 <section id="specialties">
   <div class="wrap">
     <div class="center">
-      <div class="eyebrow">Clinical Specialties · Dr. Shiva Kolli</div>
-      <h2 class="sec-title">Conditions Treated at Newtons Hospitals</h2>
-      <p class="sec-desc">Select a condition to review evaluation, monitoring, and long-term care across our 5 centers.</p>
+      <div class="eyebrow">Clinical Care</div>
+      <h2 class="sec-title">Conditions We Treat</h2>
     </div>
     <div class="spec-layout">
       <div class="spec-index" role="tablist" aria-label="Chronic Care Specialties" id="specTabs"></div>
@@ -806,119 +723,84 @@ footer {
 <section id="testimonials" class="alt-bg">
   <div class="wrap">
     <div class="center">
-      <div class="eyebrow">Patient Stories</div>
-      <h2 class="sec-title">Heard from Real Patients</h2>
+      <div class="eyebrow">Reviews</div>
+      <h2 class="sec-title">Patient Stories</h2>
     </div>
     <div class="testi-grid">
       <div class="tcard">
         <div class="stars">★★★★★</div>
-        <p class="tcard-text">"The care I received was exceptional. The AI diagnosis was clearly explained — it felt like stepping into the future of medicine."</p>
-        <div class="tcard-author"><div class="tav">S</div><div><div class="tav-name">Srinivasa Rao</div><div class="tav-city">Patient, Nandigama</div></div></div>
+        <p class="tcard-text">"Clear explanations and attentive follow-up throughout my visit."</p>
+        <div class="tcard-author"><div class="tav">S</div><div><div class="tav-name">Srinivasa Rao</div><div class="tav-city">Nandigama</div></div></div>
       </div>
       <div class="tcard">
         <div class="stars">★★★★★</div>
-        <p class="tcard-text">"Incredibly fast service. The combination of advanced technology with genuine human expertise gave me complete peace of mind."</p>
-        <div class="tcard-author"><div class="tav">P</div><div><div class="tav-name">Padmavathi Reddy</div><div class="tav-city">Patient, Madhira</div></div></div>
+        <p class="tcard-text">"Quick check-in and reassuring care from the clinical team."</p>
+        <div class="tcard-author"><div class="tav">P</div><div><div class="tav-name">Padmavathi Reddy</div><div class="tav-city">Madhira</div></div></div>
       </div>
       <div class="tcard">
         <div class="stars">★★★★★</div>
-        <p class="tcard-text">"Newtons Hospitals truly represents the future of healthcare. The seamless integration of technology into clinical care is remarkable."</p>
-        <div class="tcard-author"><div class="tav">R</div><div><div class="tav-name">Ramesh Babu</div><div class="tav-city">Patient, Jaggayyapeta</div></div></div>
+        <p class="tcard-text">"Smooth experience from diagnostics to prescription."</p>
+        <div class="tcard-author"><div class="tav">R</div><div><div class="tav-name">Ramesh Babu</div><div class="tav-city">Jaggayyapeta</div></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- #2 HMS, #3 FRANCHISE, #4 DOCTOR'S APP -->
+<!-- PRODUCTS -->
 <section id="products">
   <div class="wrap">
     <div class="center">
-      <div class="eyebrow">For Hospitals, Partners &amp; Doctors</div>
-      <h2 class="sec-title">HMS, Franchise &amp; Doctor's AI App</h2>
-      <p class="sec-desc">Run your hospital with automated HMS, open a turn-key Newtons franchise, or equip doctors with our clinical AI app.</p>
+      <div class="eyebrow">Technology</div>
+      <h2 class="sec-title">Software &amp; Franchises</h2>
     </div>
 
     <div class="split-grid">
-      <!-- #2 HMS -->
       <div class="split-card featured">
         <div class="card-meta">
           <div class="ic-box"><i class="fa-solid fa-hospital"></i></div>
-          <span class="badge">HMS Software</span>
+          <span class="badge">HMS</span>
         </div>
-        <h3>Hospital Management (HMS)</h3>
-        <p class="sub-head">Runs your entire hospital smoothly from patient entry to discharge.</p>
+        <h3>Hospital HMS</h3>
+        <p class="sub-head">Automated operations from entry to discharge.</p>
         <ul class="feature-list">
-          <li><i class="fa-solid fa-check"></i><span><strong>AI Scribe:</strong> Listens and writes patient notes automatically.</span></li>
-          <li><i class="fa-solid fa-check"></i><span><strong>Voice Check-In:</strong> Patients speak in their own language.</span></li>
-          <li><i class="fa-solid fa-check"></i><span><strong>Lab Sync:</strong> Reports flow straight from lab machines.</span></li>
-          <li><i class="fa-solid fa-check"></i><span><strong>Stock &amp; Bills:</strong> Auto medicine inventory and final billing.</span></li>
+          <li><i class="fa-solid fa-check"></i><span>AI Scribe writes notes automatically</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Voice check-in in any language</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Direct lab machine sync</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Auto stock &amp; discharge billing</span></li>
         </ul>
-        <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Open Hospital HMS <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Launch HMS <i class="fa-solid fa-arrow-right"></i></a>
       </div>
 
-      <!-- #3 FRANCHISE -->
       <div class="split-card rank-2">
         <div class="card-meta">
           <div class="ic-box ic-action"><i class="fa-solid fa-store"></i></div>
           <span class="badge">Franchise</span>
         </div>
-        <h3>Newtons Hospital Franchise</h3>
-        <p class="sub-head">Launch a modern AI-powered hospital or center in your town.</p>
+        <h3>Turn-Key Franchise</h3>
+        <p class="sub-head">Open a Newtons center in your town.</p>
         <ul class="feature-list">
-          <li><i class="fa-solid fa-check"></i><span><strong>Turn-Key Setup:</strong> HMS, AI tools, and workflows ready on day one.</span></li>
-          <li><i class="fa-solid fa-check"></i><span><strong>Hardware Included:</strong> Equipment sourced through our store.</span></li>
-          <li><i class="fa-solid fa-check"></i><span><strong>Stock &amp; Billing:</strong> Smart pharmacy inventory &amp; auto billing.</span></li>
-          <li><i class="fa-solid fa-check"></i><span><strong>Staff Training:</strong> Full onboarding and clinical advisory.</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Day-one software &amp; workflows</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Medical hardware included</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Pharmacy inventory &amp; supply</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Staff onboarding &amp; training</span></li>
         </ul>
-        <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-action btn-full">Explore Franchise <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-action btn-full">View Store <i class="fa-solid fa-arrow-right"></i></a>
       </div>
 
-      <!-- #4 DOCTOR'S APP -->
       <div class="split-card rank-3">
         <div class="card-meta">
           <div class="ic-box ic-slate"><i class="fa-solid fa-user-doctor"></i></div>
-          <span class="badge">Doctor's App</span>
+          <span class="badge">App</span>
         </div>
-        <h3>Doctor's AI Assistant</h3>
-        <p class="sub-head">Check symptoms, review drug safety, and plan treatment faster.</p>
+        <h3>Doctor's AI App</h3>
+        <p class="sub-head">Decision support with drug safety checks.</p>
         <ul class="feature-list">
-          <li><i class="fa-solid fa-check"></i><span><strong>Patient History:</strong> Quick symptom questions &amp; summary.</span></li>
-          <li><i class="fa-solid fa-check"></i><span><strong>Medicine Guide:</strong> Safe medicine &amp; dose suggestions.</span></li>
-          <li><i class="fa-solid fa-check"></i><span><strong>Emergency Help:</strong> Early alerts for serious patients.</span></li>
-          <li><i class="fa-solid fa-check"></i><span><strong>Doctor Decides:</strong> AI only suggests. You choose.</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Symptom &amp; history summary</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Safe dose &amp; interaction guide</span></li>
+          <li><i class="fa-solid fa-check"></i><span>Early emergency alerts</span></li>
+          <li><i class="fa-solid fa-check"></i><span>AI suggests — you decide</span></li>
         </ul>
-        <a href="https://app.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">Open Doctor's App <i class="fa-solid fa-arrow-right"></i></a>
-      </div>
-    </div>
-
-    <p class="cms-note">Running a standalone single-room clinic? <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer">Clinic CMS</a></p>
-
-    <div class="workflow-box">
-      <div class="tab-nav" role="tablist" aria-label="How it works">
-        <button class="tab-btn active" type="button" onclick="openTab(event, 'wf-hms')">Hospital HMS</button>
-        <button class="tab-btn" type="button" onclick="openTab(event, 'wf-fr')">Franchise Setup</button>
-        <button class="tab-btn" type="button" onclick="openTab(event, 'wf-doc')">Doctor's App</button>
-      </div>
-      <div id="wf-hms" class="tab-panel active">
-        <div class="step-grid">
-          <div class="step-card"><h4><span class="step-num">1</span> AI Scribe &amp; Voice</h4><p>Patients speak in their own language. AI Scribe writes visit notes automatically and queues tests.</p></div>
-          <div class="step-card"><h4><span class="step-num">2</span> Auto Lab Reports</h4><p>Results flow straight from lab machines. Abnormal values are flagged with suggested updates.</p></div>
-          <div class="step-card"><h4><span class="step-num">3</span> Auto Stock &amp; Bill</h4><p>Medicine stock updates automatically and a single clear bill is ready at discharge.</p></div>
-        </div>
-      </div>
-      <div id="wf-fr" class="tab-panel">
-        <div class="step-grid">
-          <div class="step-card"><h4><span class="step-num">1</span> Store &amp; Hardware</h4><p>Pick your center model and receive essential medical hardware and setup guidance.</p></div>
-          <div class="step-card"><h4><span class="step-num">2</span> HMS + AI Deployment</h4><p>Go live with Hospital HMS, AI Scribe, lab sync, pharmacy stock, and automated billing.</p></div>
-          <div class="step-card"><h4><span class="step-num">3</span> Training &amp; Launch</h4><p>Your staff is trained end-to-end with ongoing clinical and advisory support.</p></div>
-        </div>
-      </div>
-      <div id="wf-doc" class="tab-panel">
-        <div class="step-grid">
-          <div class="step-card"><h4><span class="step-num">1</span> Enter Symptoms</h4><p>Type why the patient is visiting. AI suggests key questions and builds a concise summary.</p></div>
-          <div class="step-card"><h4><span class="step-num">2</span> Plan Treatment</h4><p>Review standard steps, safe doses, and drug warnings. You write the final prescription.</p></div>
-          <div class="step-card"><h4><span class="step-num">3</span> Emergency Help</h4><p>Enter vitals to flag risks early and pull up rapid care steps for critical patients.</p></div>
-        </div>
+        <a href="https://app.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">Open App <i class="fa-solid fa-arrow-right"></i></a>
       </div>
     </div>
 
@@ -926,18 +808,20 @@ footer {
       <div class="dl-card">
         <div class="dl-info">
           <div class="ic-box"><i class="fa-brands fa-google-play"></i></div>
-          <div><h4>Doctor's App — Android</h4><p>For Android phones &amp; tablets</p></div>
+          <div><h4>Android Edition</h4><p>Phones &amp; tablets</p></div>
         </div>
-        <a href="https://androidapps.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Google Play</a>
+        <a href="https://androidapps.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Download</a>
       </div>
       <div class="dl-card">
         <div class="dl-info">
           <div class="ic-box"><i class="fa-brands fa-apple"></i></div>
-          <div><h4>Doctor's App — iPhone / iPad</h4><p>Open → Share → "Add to Home Screen"</p></div>
+          <div><h4>iPhone / iPad</h4><p>Share → "Add to Home Screen"</p></div>
         </div>
-        <a href="https://app.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Open Web App</a>
+        <a href="https://app.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Web App</a>
       </div>
     </div>
+
+    <p class="cms-note">Single-room practice? <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer">Clinic CMS</a></p>
   </div>
 </section>
 
@@ -945,62 +829,56 @@ footer {
 <section id="pricing" class="alt-bg">
   <div class="wrap">
     <div class="center">
-      <div class="eyebrow">Transparent Plans</div>
-      <h2 class="sec-title">Simple Pricing</h2>
-      <p class="sec-desc">Plans for patients visiting our hospitals, plus hospital HMS and Doctor's AI subscriptions.</p>
+      <div class="eyebrow">Subscriptions</div>
+      <h2 class="sec-title">Plans &amp; Membership</h2>
     </div>
 
     <div class="pricing-grid">
       <div class="price-card gold">
         <h3>Gold Membership</h3>
-        <p class="price-desc">For patients &amp; families.</p>
-        <div class="price-row"><span class="price-amount">₹100</span><span class="price-period">/ month</span></div>
-        <div class="price-alt">Active across all 5 branches</div>
+        <p class="price-desc">Patients &amp; families</p>
+        <div class="price-row"><span class="price-amount">₹100</span><span class="price-period">/ mo</span></div>
+        <div class="price-alt">Valid across network</div>
         <div class="price-divider"></div>
         <ul class="price-features">
-          <li><i class="fa-solid fa-check"></i> Unlimited Free Consultations</li>
-          <li><i class="fa-solid fa-check"></i> Priority Appointment Booking</li>
-          <li><i class="fa-solid fa-check"></i> 80% Off All Medications</li>
-          <li><i class="fa-solid fa-check"></i> Chronic Care Follow-Up</li>
-          <li><i class="fa-solid fa-check"></i> AP &amp; Telangana Center Access</li>
+          <li><i class="fa-solid fa-check"></i> Unlimited free consultations</li>
+          <li><i class="fa-solid fa-check"></i> Priority appointment slots</li>
+          <li><i class="fa-solid fa-check"></i> 80% off medications</li>
+          <li><i class="fa-solid fa-check"></i> Ongoing chronic follow-up</li>
         </ul>
-        <button type="button" class="btn btn-action btn-full" onclick="bookWhatsApp(null,null,'gold')"><i class="fa-brands fa-whatsapp"></i> Book &amp; Join Gold</button>
+        <button type="button" class="btn btn-action btn-full" onclick="bookWhatsApp(null,null,'gold')"><i class="fa-brands fa-whatsapp"></i> Join Gold</button>
       </div>
 
       <div class="price-card featured">
         <h3>Hospital HMS</h3>
-        <p class="price-desc">For hospitals &amp; nursing homes.</p>
-        <div class="price-row"><span class="price-amount">₹990</span><span class="price-period">/ month</span></div>
-        <div class="price-alt">or <strong class="mono">₹9,999</strong> / year <span class="save-badge">Save 15%</span></div>
+        <p class="price-desc">Hospitals &amp; nursing homes</p>
+        <div class="price-row"><span class="price-amount">₹990</span><span class="price-period">/ mo</span></div>
+        <div class="price-alt"><strong class="mono">₹9,999</strong> / yr <span class="save-badge">Save 15%</span></div>
         <div class="price-divider"></div>
         <ul class="price-features">
-          <li><i class="fa-solid fa-check"></i> AI Scribe (Auto-Writes Notes)</li>
-          <li><i class="fa-solid fa-check"></i> Voice Check-In in Any Language</li>
-          <li><i class="fa-solid fa-check"></i> Direct Lab Machine Sync</li>
-          <li><i class="fa-solid fa-check"></i> Smart Treatment Updates</li>
-          <li><i class="fa-solid fa-check"></i> Auto Medicine Stock &amp; Billing</li>
+          <li><i class="fa-solid fa-check"></i> Full cloud suite included</li>
+          <li><i class="fa-solid fa-check"></i> Unlimited staff logins</li>
+          <li><i class="fa-solid fa-check"></i> Automatic feature updates</li>
+          <li><i class="fa-solid fa-check"></i> Dedicated setup support</li>
         </ul>
-        <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Set Up Hospital HMS</a>
+        <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Start HMS</a>
       </div>
 
       <div class="price-card">
         <h3>Doctor's App</h3>
-        <p class="price-desc">For individual doctors.</p>
-        <div class="price-row"><span class="price-amount">₹500</span><span class="price-period">/ month</span></div>
-        <div class="price-alt">or <strong class="mono">₹3,000</strong> / year <span class="save-badge">Save 50%</span></div>
+        <p class="price-desc">Individual clinicians</p>
+        <div class="price-row"><span class="price-amount">₹500</span><span class="price-period">/ mo</span></div>
+        <div class="price-alt"><strong class="mono">₹3,000</strong> / yr <span class="save-badge">Save 50%</span></div>
         <div class="price-divider"></div>
         <ul class="price-features">
-          <li><i class="fa-solid fa-check"></i> Symptom &amp; History Helper</li>
-          <li><i class="fa-solid fa-check"></i> Medicine &amp; Dose Guide</li>
-          <li><i class="fa-solid fa-check"></i> Emergency Care Alerts</li>
-          <li><i class="fa-solid fa-check"></i> Drug Safety Checks</li>
-          <li><i class="fa-solid fa-check"></i> Unlimited Patients</li>
+          <li><i class="fa-solid fa-check"></i> Unlimited patient queries</li>
+          <li><i class="fa-solid fa-check"></i> Android + iOS access</li>
+          <li><i class="fa-solid fa-check"></i> No per-patient charges</li>
+          <li><i class="fa-solid fa-check"></i> Continuous AI upgrades</li>
         </ul>
         <a href="https://app.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">Get Started</a>
       </div>
     </div>
-
-    <p class="cms-note">Opening a new center? <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer">View Franchise Packages</a> &nbsp;·&nbsp; Small clinic? <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer">Clinic CMS</a></p>
   </div>
 </section>
 
@@ -1009,68 +887,43 @@ footer {
   <div class="wrap">
     <div class="about-grid">
       <div>
-        <div class="eyebrow">Chief Consultant · Mission</div>
+        <div class="eyebrow">Philosophy</div>
         <h2 class="sec-title">Medicine Reimagined</h2>
-        <p class="sec-desc">Led by <b>Dr. Shiva Kolli</b>, Newtons bridges clinical expertise and artificial intelligence—so every patient receives faster, more accurate, and deeply personal care.</p>
         <blockquote class="doctor-quote">
           "AI won't replace doctors. But doctors who use AI will replace those who don't."
-          <cite>— Dr. Shiva Kolli, Chief Consultant · Newtons Ai &amp; Hospitals</cite>
+          <cite>— Dr. Shiva Kolli, Chief Consultant</cite>
         </blockquote>
-        <div class="afl">
-          <div class="afl-item">
-            <div class="ic-box"><i class="fa-solid fa-brain"></i></div>
-            <div><h4>AI-Powered Diagnosis</h4><p>Trained on 1 lakh+ real patient cases across medical disciplines.</p></div>
-          </div>
-          <div class="afl-item">
-            <div class="ic-box ic-slate"><i class="fa-solid fa-microphone"></i></div>
-            <div><h4>AI Scribe &amp; Voice EMR</h4><p>Zero-typing visit notes in the patient's own language.</p></div>
-          </div>
-          <div class="afl-item">
-            <div class="ic-box ic-action"><i class="fa-solid fa-heart-pulse"></i></div>
-            <div><h4>IoT Smart Monitoring</h4><p>Real-time vital tracking with early alerts for critical patients.</p></div>
-          </div>
-          <div class="afl-item">
-            <div class="ic-box ic-ochre"><i class="fa-solid fa-crown"></i></div>
-            <div><h4>Gold Membership</h4><p>₹100/mo — unlimited consultations &amp; 80% off all medications.</p></div>
-          </div>
-        </div>
       </div>
 
-      <div>
-        <div class="met-grid">
-          <div class="met-tile"><span class="met-num">1 Lakh+</span><div class="met-lbl">Cases Analyzed</div></div>
-          <div class="met-tile"><span class="met-num">5 Centers</span><div class="met-lbl">AP &amp; Telangana</div></div>
-          <div class="met-tile"><span class="met-num">24/7</span><div class="met-lbl">AI Availability</div></div>
-          <div class="met-tile"><span class="met-num">10k+</span><div class="met-lbl">Doctors Using AI</div></div>
+      <div class="afl">
+        <div class="afl-item">
+          <div class="ic-box"><i class="fa-solid fa-brain"></i></div>
+          <div><h4>Evidence-Led</h4><p>Guideline-backed care</p></div>
         </div>
-        <div class="eco-strip" aria-label="Newtons ecosystem links">
-          <a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer" class="eco-chip"><i class="fa-solid fa-house-medical"></i> Hospitals</a>
-          <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="eco-chip"><i class="fa-solid fa-hospital"></i> Hospital HMS</a>
-          <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="eco-chip"><i class="fa-solid fa-store"></i> Franchise Store</a>
-          <a href="https://app.newtons.in" target="_blank" rel="noopener noreferrer" class="eco-chip"><i class="fa-solid fa-user-doctor"></i> Doctor's App</a>
-          <a href="https://consents.newtons.in" target="_blank" rel="noopener noreferrer" class="eco-chip muted-link">Consent Forms</a>
-          <a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer" class="eco-chip muted-link">NEET PG / SS</a>
-          <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer" class="eco-chip muted-link">Clinic CMS</a>
+        <div class="afl-item">
+          <div class="ic-box ic-slate"><i class="fa-solid fa-chart-line"></i></div>
+          <div><h4>Continuity</h4><p>Trend-based follow-up</p></div>
+        </div>
+        <div class="afl-item">
+          <div class="ic-box ic-action"><i class="fa-solid fa-heart-pulse"></i></div>
+          <div><h4>Smart Alerts</h4><p>Live vital monitoring</p></div>
+        </div>
+        <div class="afl-item">
+          <div class="ic-box ic-ochre"><i class="fa-solid fa-language"></i></div>
+          <div><h4>Regional Ready</h4><p>Built for local patients</p></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT & FRANCHISE -->
+<!-- CONTACT -->
 <section id="contact" class="alt-bg">
   <div class="wrap">
     <div class="contact-grid">
       <div>
-        <div class="eyebrow">Patients &amp; Prospective Partners</div>
-        <h2 class="sec-title">Visit or Partner With Us</h2>
-        <p class="sec-desc">Book a visit at your nearest Newtons Hospital on WhatsApp, or open a turn-key hospital franchise with HMS, hardware, and staff training included.</p>
-        <div class="franchise-tags">
-          <span><i class="fa-solid fa-check"></i> Hospital HMS Included</span>
-          <span><i class="fa-solid fa-check"></i> Smart Medicine Stock</span>
-          <span><i class="fa-solid fa-check"></i> Hardware Included</span>
-          <span><i class="fa-solid fa-check"></i> Staff Training</span>
-        </div>
+        <div class="eyebrow">Connect</div>
+        <h2 class="sec-title">Reach Our Desk</h2>
         <div class="ci-list">
           <div class="ci-item">
             <div class="ic-box"><i class="fa-solid fa-location-dot"></i></div>
@@ -1078,27 +931,24 @@ footer {
           </div>
           <a href="tel:+916363111328" class="ci-item">
             <div class="ic-box ic-action"><i class="fa-solid fa-phone"></i></div>
-            <div><h5>Helpline / WhatsApp</h5><p class="mono">+91 63631 11328</p></div>
+            <div><h5>Helpline</h5><p class="mono">+91 63631 11328</p></div>
           </a>
           <a href="mailto:shiva@newtons.in" class="ci-item">
             <div class="ic-box ic-slate"><i class="fa-solid fa-envelope"></i></div>
-            <div><h5>Clinical / Advisory</h5><p>shiva@newtons.in</p></div>
+            <div><h5>Clinical Desk</h5><p>shiva@newtons.in</p></div>
           </a>
           <a href="mailto:support@newtons.in" class="ci-item">
             <div class="ic-box"><i class="fa-solid fa-headset"></i></div>
-            <div><h5>HMS Support</h5><p>support@newtons.in</p></div>
+            <div><h5>Tech Support</h5><p>support@newtons.in</p></div>
           </a>
         </div>
       </div>
 
       <div class="c-panel">
-        <h3>Book or Start a Franchise</h3>
-        <p>Tap to message us directly on WhatsApp for patient appointments, or inquire about opening a Newtons hospital franchise.</p>
+        <h3>Direct Inquiry</h3>
         <div class="cp-btns">
-          <button type="button" class="btn btn-action btn-full" onclick="bookWhatsApp()"><i class="fa-brands fa-whatsapp"></i> Book Appointment on WhatsApp</button>
-          <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full"><i class="fa-solid fa-store"></i> Apply for Hospital Franchise</a>
-          <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full"><i class="fa-solid fa-hospital"></i> Launch Hospital HMS</a>
-          <button type="button" class="btn btn-ghost btn-full" onclick="openAdvisory()"><i class="fa-solid fa-handshake"></i> Franchise / Advisory Inquiry</button>
+          <button type="button" class="btn btn-action btn-full" onclick="bookWhatsApp()"><i class="fa-brands fa-whatsapp"></i> WhatsApp Desk</button>
+          <button type="button" class="btn btn-ghost btn-full" onclick="openAdvisory()"><i class="fa-solid fa-handshake"></i> Partnership Form</button>
         </div>
       </div>
     </div>
@@ -1111,33 +961,31 @@ footer {
   <div class="wrap">
     <div class="ft-grid">
       <div>
-        <div class="ft-name">Newtons Hospitals</div>
-        <div class="ft-tag">Dr. Shiva Kolli · 5 Centers · HMS · Franchise</div>
-        <div class="ft-desc">"AI won't replace doctors. But doctors who use AI will replace those who don't."</div>
+        <div class="ft-name">Newtons Ai &amp; Hospitals</div>
+        <div class="ft-desc">AI-assisted healthcare &amp; clinical software.</div>
       </div>
       <div class="ft-col">
         <h5>Navigate</h5>
-        <a href="#branches">5 Locations</a>
-        <a href="#specialties">Clinical Specialties</a>
-        <a href="#testimonials">Patient Stories</a>
-        <a href="#products">HMS · Franchise · App</a>
+        <a href="#branches">Locations</a>
+        <a href="#specialties">Specialties</a>
+        <a href="#products">Products</a>
         <a href="#pricing">Pricing</a>
-        <a href="#contact">Contact &amp; Franchise</a>
+        <a href="#contact">Contact</a>
       </div>
       <div class="ft-col">
         <h5>Platforms</h5>
-        <a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer">Newtons Hospitals</a>
+        <a href="https://hospital.newtons.in" target="_blank" rel="noopener noreferrer">Hospital Portal</a>
         <a href="https://hms.newtons.in" target="_blank" rel="noopener noreferrer">Hospital HMS</a>
-        <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer">Hospital Franchise</a>
+        <a href="https://store.newtons.in" target="_blank" rel="noopener noreferrer">Franchise Store</a>
         <a href="https://app.newtons.in" target="_blank" rel="noopener noreferrer">Doctor's AI App</a>
-        <a href="https://consents.newtons.in" target="_blank" rel="noopener noreferrer" class="subtle">Consent Forms</a>
-        <a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer" class="subtle">NEET PG / SS</a>
+        <a href="https://consents.newtons.in" target="_blank" rel="noopener noreferrer" class="subtle">Consents</a>
+        <a href="https://neetpg.newtons.in" target="_blank" rel="noopener noreferrer" class="subtle">NEET PG/SS</a>
         <a href="https://cms.newtons.in" target="_blank" rel="noopener noreferrer" class="subtle">Clinic CMS</a>
       </div>
     </div>
     <div class="ft-bottom">
-      <p>© <span id="yr"></span> Newtons Ai &amp; Hospitals · Dr. Shiva Kolli. All rights reserved.</p>
-      <p>AP &amp; Telangana · <a href="mailto:drnewtonsai@gmail.com" class="inline-link">drnewtonsai@gmail.com</a></p>
+      <p>© <span id="yr"></span> Newtons Ai &amp; Hospitals</p>
+      <p><a href="mailto:drnewtonsai@gmail.com" class="inline-link">drnewtonsai@gmail.com</a></p>
     </div>
   </div>
 </footer>
@@ -1146,33 +994,33 @@ footer {
 <div class="mobile-bottom-dock">
   <div class="dock-grid">
     <a href="tel:+916363111328" class="dock-btn"><i class="fa-solid fa-phone ic-action"></i><span>Call</span></a>
-    <button type="button" onclick="visitNearest()" class="dock-btn primary"><i class="fa-solid fa-diamond-turn-right"></i><span id="dock-btn-text">Nearest Center</span></button>
+    <button type="button" onclick="visitNearest()" class="dock-btn primary"><i class="fa-solid fa-diamond-turn-right"></i><span id="dock-btn-text">Nearest</span></button>
     <button type="button" onclick="bookWhatsApp()" class="dock-btn"><i class="fa-brands fa-whatsapp ic-action"></i><span>Book</span></button>
   </div>
 </div>
 
-<!-- FRANCHISE / ADVISORY MODAL -->
+<!-- ADVISORY MODAL -->
 <div class="overlay" id="consultOverlay" role="dialog" aria-modal="true" aria-labelledby="consultTitle">
   <div class="modal-card">
     <div class="modal-head">
       <div>
-        <h3 id="consultTitle">Franchise / Hospital Advisory</h3>
-        <p>Send your inquiry directly to Dr. Shiva Kolli's desk via WhatsApp or Email.</p>
+        <h3 id="consultTitle">Partnership Inquiry</h3>
+        <p>Send directly via WhatsApp or Email.</p>
       </div>
       <button class="icon-btn" id="consultClose" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
     </div>
     <form id="consultForm">
       <div class="field">
         <label for="cName">Name / Organization</label>
-        <input type="text" id="cName" placeholder="e.g., City Hospital or Dr. Srinivas" required>
+        <input type="text" id="cName" placeholder="e.g., City Hospital" required>
       </div>
       <div class="field">
-        <label for="cRegion">City / Preferred Region</label>
+        <label for="cRegion">City / Region</label>
         <select id="cRegion"></select>
       </div>
       <div class="field">
         <label for="cNote">Note (Optional)</label>
-        <textarea id="cNote" placeholder="Number of beds, franchise plan, or brief context…"></textarea>
+        <textarea id="cNote" placeholder="Beds, franchise plan, or brief context…"></textarea>
       </div>
       <div class="modal-actions">
         <button type="submit" class="btn btn-action"><i class="fa-brands fa-whatsapp"></i> WhatsApp</button>
@@ -1188,21 +1036,21 @@ footer {
 const CONTACT = { waNumber: '916363111328', email: 'shiva@newtons.in' };
 
 const BRANCHES = [
-  { id: 'nandigama', name: 'Nandigama', state: 'AP · Main', addr: 'Kaalavakatta Road, Near KVR College, Nandigama 521185, AP', lat: 16.7663, lon: 80.2922, link: 'https://maps.app.goo.gl/KcXwc2S9wxxdP7L78' },
+  { id: 'nandigama', name: 'Nandigama', state: 'AP · Main', addr: 'Kaalavakatta Rd, Near KVR College, 521185', lat: 16.7663, lon: 80.2922, link: 'https://maps.app.goo.gl/KcXwc2S9wxxdP7L78' },
   { id: 'madhira', name: 'Madhira', state: 'TS', addr: 'Main Road, Madhira, Telangana', lat: 17.0321, lon: 80.3626, link: 'https://maps.app.goo.gl/LqNdd9KyEroNP8iS7' },
-  { id: 'kanchikacherla', name: 'Kanchikacherla', state: 'AP', addr: 'Newtons AI & Hospitals, Kanchikacherla, AP', lat: 16.685609044818516, lon: 80.38905752049456, link: 'https://www.google.com/maps/search/Newtons+AI+%26+Hospitals+Kanchikacherla' },
-  { id: 'jaggayyapeta', name: 'Jaggayyapeta', state: 'AP', addr: 'Town Center, Jaggayyapeta, Andhra Pradesh', lat: 16.8938, lon: 80.1012, link: 'https://www.google.com/maps/search/Newtons+Ai+Hospital+Jaggayyapeta' },
-  { id: 'chandarlapadu', name: 'Chandarlapadu', state: 'AP', addr: 'Main Road, Chandarlapadu, Andhra Pradesh 521182', lat: 16.693951843121464, lon: 80.20405008990028, link: 'https://maps.app.goo.gl/njnDZRqQh569hovJ6' }
+  { id: 'kanchikacherla', name: 'Kanchikacherla', state: 'AP', addr: 'Newtons AI & Hospitals, Kanchikacherla', lat: 16.685609044818516, lon: 80.38905752049456, link: 'https://www.google.com/maps/search/Newtons+AI+%26+Hospitals+Kanchikacherla' },
+  { id: 'jaggayyapeta', name: 'Jaggayyapeta', state: 'AP', addr: 'Town Center, Jaggayyapeta, AP', lat: 16.8938, lon: 80.1012, link: 'https://www.google.com/maps/search/Newtons+Ai+Hospital+Jaggayyapeta' },
+  { id: 'chandarlapadu', name: 'Chandarlapadu', state: 'AP', addr: 'Main Road, Chandarlapadu, 521182', lat: 16.693951843121464, lon: 80.20405008990028, link: 'https://maps.app.goo.gl/njnDZRqQh569hovJ6' }
 ];
 
 const SPECIALTIES = [
-  { id: 'diabetes', name: 'Diabetes', code: 'Metabolic Care', desc: 'Individualized control of blood glucose and long-term metabolic risk — built for durable stability, complication prevention, and daily sustainability.', points: [['Glycemic Optimization', 'Tailored regimen design and dose refinement aligned with daily routines.'], ['Complication Screening', 'Proactive renal, retinal, cardiac, and neuropathy risk checks.'], ['Multi-Morbidity Balance', 'Coordinated care alongside hypertension, CKD, or heart failure.'], ['Structured Follow-Up', 'Trend-driven monitoring instead of isolated single-reading checks.']], note: 'Available across all 5 Newtons Hospitals branches' },
-  { id: 'ra', name: 'Rheumatoid Arthritis', code: 'Autoimmune / Joint', desc: 'Targeted diagnostic evaluation and structured long-term control of inflammatory joint disease — reducing pain, calming flares, and protecting mobility.', points: [['Early Identification', 'Distinguishing inflammatory arthritis from degenerative wear.'], ['Flare Stabilization', 'Timely symptom control and inflammation tracking over time.'], ['Joint Preservation', 'Long-term strategies focused on protecting function and comfort.'], ['Safety Monitoring', 'Regular laboratory review alongside ongoing chronic therapy.']], note: 'Evidence-backed long-term autoimmune care' },
-  { id: 'hypertension', name: 'Hypertension', code: 'Cardiovascular Risk', desc: 'Precision blood pressure evaluation and control — including resistant or labile hypertension — integrated with heart, kidney, and vascular protection.', points: [['Accurate Profiling', 'Correlating clinic readings with longitudinal home trends.'], ['Resistant Cases', 'Systematic review for secondary causes and regimen optimization.'], ['Organ Protection', 'Reducing cumulative strain on kidneys, heart, and brain.'], ['Lifestyle Alignment', 'Practical sodium, weight, and stress guidance built to last.']], note: 'Cardiovascular & renal risk prevention' },
-  { id: 'anemia', name: 'Anemia', code: 'Hematologic Care', desc: 'Root-cause evaluation beyond surface hemoglobin values — identifying iron-deficiency, nutritional, chronic-disease, and complex overlapping drivers.', points: [['Root-Cause Workup', 'Pinpointing deficiency, blood loss, or systemic contributors.'], ['Tailored Correction', 'Matched oral or supervised hospital-based replenishment plans.'], ['CKD & Chronic Links', 'Specialized management in kidney and inflammatory disease.'], ['Recovery Tracking', 'Clear milestones confirming durable hemoglobin restoration.']], note: 'Acute & chronic anemia evaluation' },
-  { id: 'ckd', name: 'Chronic Kidney Disease (CKD)', code: 'Renal Care', desc: 'Early detection and disciplined renal preservation protocols designed to slow progression, balance electrolytes, and ensure medication safety at every stage.', points: [['Early Detection', 'Proactive screening in diabetes, hypertension, and high-risk adults.'], ['Progression Control', 'Renal-protective therapy aligned with strict BP and sugar targets.'], ['Medication Safety', 'Kidney-safe dosing adjustments across concurrent prescriptions.'], ['Continuity Planning', 'Coordinated inpatient and outpatient care for advanced stages.']], note: 'Protective care across early to advanced CKD' },
-  { id: 'hf', name: 'Heart Failure', code: 'Cardiac Care', desc: 'Guideline-directed care for chronic and decompensated heart failure — uniting stabilization, fluid balance, symptom relief, and structured recovery.', points: [['Symptom Stabilization', 'Addressing breathlessness, fatigue, and fluid overload promptly.'], ['Guideline Therapy', 'Stepwise optimization of evidence-based cardiac regimens.'], ['Readmission Prevention', 'Early-warning monitoring and timely outpatient adjustments.'], ['Cardiorenal Sync', 'Safely balancing heart and kidney priorities together.']], note: 'OPD, inpatient & critical care coordination' },
-  { id: 'other', name: 'Complex Chronic Care', code: 'Multi-Morbidity', desc: 'Unified adult medicine oversight where metabolic, cardiac, renal, autoimmune, and systemic conditions overlap — managed under one coherent plan.', points: [['Unified Review', 'Reconciling multiple diagnoses and prescriptions into one plan.'], ['Preventive Focus', 'Longitudinal surveillance catching deterioration early.'], ['Complex Diagnostics', 'Structured clinical reasoning supported by Newtons AI insights.'], ['Hospital Readiness', 'Seamless escalation across all 5 AP & Telangana centers.']], note: 'Chief Consultant oversight for complex cases' }
+  { id: 'diabetes', name: 'Diabetes', code: 'Metabolic', desc: 'Tailored blood sugar control focused on preventing long-term complications.', points: [['Glycemic Control', 'Routine-aligned dose plans.'], ['Risk Screening', 'Kidney, eye, nerve & heart checks.'], ['Multi-Morbidity', 'Synced with BP, CKD & heart care.'], ['Follow-Up', 'Trend-based ongoing tracking.']] },
+  { id: 'ra', name: 'Rheumatoid Arthritis', code: 'Autoimmune', desc: 'Early diagnosis and long-term control to calm flares and protect joints.', points: [['Early Detection', 'Inflammatory vs wear arthritis.'], ['Flare Control', 'Targeted symptom relief.'], ['Joint Protection', 'Long-term mobility care.'], ['Lab Monitoring', 'Safe ongoing therapy checks.']] },
+  { id: 'hypertension', name: 'Hypertension', code: 'Cardiovascular', desc: 'Precision blood pressure management integrated with heart and kidney protection.', points: [['Home + Clinic', 'Longitudinal BP tracking.'], ['Resistant Cases', 'Secondary-cause evaluation.'], ['Organ Safety', 'Brain, heart & renal protection.'], ['Lifestyle Plan', 'Practical diet & stress steps.']] },
+  { id: 'anemia', name: 'Anemia', code: 'Hematology', desc: 'Root-cause workup and durable iron or nutritional restoration.', points: [['Root Cause', 'Deficiency & systemic checks.'], ['Replenishment', 'Oral or supervised therapy.'], ['Chronic Links', 'CKD & inflammatory care.'], ['Recovery', 'Tracked hemoglobin milestones.']] },
+  { id: 'ckd', name: 'Chronic Kidney Disease', code: 'Renal', desc: 'Kidney preservation protocols to slow progression and keep doses safe.', points: [['Early Screening', 'High-risk adult detection.'], ['Progression', 'Strict BP & sugar targets.'], ['Dose Safety', 'Kidney-adjusted medicines.'], ['Continuity', 'OPD & inpatient coordination.']] },
+  { id: 'hf', name: 'Heart Failure', code: 'Cardiac', desc: 'Guideline-directed stabilization, fluid balance, and recovery.', points: [['Stabilization', 'Prompt relief of overload.'], ['Guideline Care', 'Stepwise cardiac regimens.'], ['Prevention', 'Early-warning check-ins.'], ['Cardiorenal', 'Balanced heart & kidney care.']] },
+  { id: 'other', name: 'Complex Chronic Care', code: 'Multi-Morbidity', desc: 'Unified care when multiple overlapping conditions need one clear plan.', points: [['Unified Plan', 'Reconciled prescriptions.'], ['Prevention', 'Early deterioration alerts.'], ['AI Support', 'Structured clinical reasoning.'], ['Inpatient Ready', 'Escalation across network.']] }
 ];
 
 let nearestLink = BRANCHES[0].link;
@@ -1216,36 +1064,34 @@ const showToast = (msg) => {
   toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
 };
 
-// Direct WhatsApp booking helper
 function bookWhatsApp(branchId = null, specId = null, plan = null) {
   const b = branchId ? BRANCHES.find(x => x.id === branchId) : null;
   const s = specId ? SPECIALTIES.find(x => x.id === specId) : null;
   let msg = 'Hello Newtons Hospitals, I would like to book a consultation';
-  if (plan === 'gold') msg += ' and join the Gold Membership (₹100/mo)';
+  if (plan === 'gold') msg += ' and join Gold Membership (₹100/mo)';
   if (s) msg += ` for ${s.name}`;
-  if (b) msg += ` at ${b.name} Branch`;
+  if (b) msg += ` at ${b.name}`;
   msg += '.';
   window.open(`https://wa.me/${CONTACT.waNumber}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
 }
 
-// Workflow tabs
-function openTab(evt, id) {
-  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-  document.getElementById(id)?.classList.add('active');
-  evt.currentTarget.classList.add('active');
-}
-
-// Theme toggle (Graphite dark / Granite light)
-const themeBtn = document.getElementById('themeBtn');
+// Theme toggle (synced between desktop header & mobile side panel)
 const applyTheme = (theme) => {
   document.documentElement.setAttribute('data-theme', theme);
   localStorage.setItem('newtons-theme', theme);
-  themeBtn.firstElementChild.className = theme === 'dark' ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+  const isDark = theme === 'dark';
+  document.querySelectorAll('[data-theme-icon]').forEach(icon => {
+    icon.className = isDark ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+  });
+  document.querySelectorAll('[data-theme-label]').forEach(lbl => {
+    lbl.textContent = isDark ? 'Dark' : 'Light';
+  });
 };
 applyTheme(localStorage.getItem('newtons-theme') || 'dark');
-themeBtn.addEventListener('click', () => {
-  applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+document.querySelectorAll('[data-theme-toggle]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
 });
 
 // Mobile drawer
@@ -1276,8 +1122,7 @@ function renderSpec(s) {
       ${s.points.map(([t, d]) => `<div class="focus-item"><strong>${t}</strong><span>${d}</span></div>`).join('')}
     </div>
     <div class="spec-panel-foot">
-      <span>${s.note}</span>
-      <button type="button" class="btn btn-action btn-sm" onclick="bookWhatsApp(null,'${s.id}')"><i class="fa-brands fa-whatsapp"></i> Book for ${s.name}</button>
+      <button type="button" class="btn btn-action btn-sm" onclick="bookWhatsApp(null,'${s.id}')"><i class="fa-brands fa-whatsapp"></i> Book Consultation</button>
     </div>`;
 }
 
@@ -1314,12 +1159,12 @@ document.getElementById('branchesGrid').innerHTML = BRANCHES.map(b => `
         <div class="br-state">${b.state}</div>
       </div>
     </div>
-    <div class="bc-name">${b.name} Branch</div>
+    <div class="bc-name">${b.name}</div>
     <div class="bc-addr">${b.addr}</div>
     <div class="bc-dist" id="dist-${b.id}"></div>
     <div class="bc-actions">
-      <a href="${b.link}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i class="fa-solid fa-diamond-turn-right"></i> Directions</a>
-      <button type="button" class="btn btn-action btn-sm" onclick="bookWhatsApp('${b.id}')" aria-label="Book ${b.name} Branch on WhatsApp"><i class="fa-brands fa-whatsapp"></i> Book</button>
+      <a href="${b.link}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i class="fa-solid fa-diamond-turn-right"></i> Map</a>
+      <button type="button" class="btn btn-action btn-sm" onclick="bookWhatsApp('${b.id}')" aria-label="Book ${b.name} on WhatsApp"><i class="fa-brands fa-whatsapp"></i></button>
     </div>
   </article>`).join('');
 
@@ -1332,26 +1177,26 @@ function haversine(a, b, c, d) {
 function findNearest(notify = false) {
   const status = document.getElementById('locStatus');
   if (!navigator.geolocation) {
-    status.innerHTML = '<i class="fa-solid fa-location-dot"></i> Showing all 5 centers (Main hub: <b>Nandigama</b>)';
+    status.innerHTML = '<i class="fa-solid fa-location-dot"></i> Main hub: <b>Nandigama</b>';
     if (notify) showToast('Geolocation not supported on this device.');
     return;
   }
-  status.innerHTML = '<i class="fa-solid fa-location-crosshairs"></i> Locating closest branch…';
+  status.innerHTML = '<i class="fa-solid fa-location-crosshairs"></i> Locating…';
   navigator.geolocation.getCurrentPosition(pos => {
     let min = Infinity, nearest = BRANCHES[0];
     BRANCHES.forEach(b => {
       const d = haversine(pos.coords.latitude, pos.coords.longitude, b.lat, b.lon);
       const el = document.getElementById(`dist-${b.id}`);
-      if (el) el.textContent = `${d.toFixed(1)} km away`;
+      if (el) el.textContent = `${d.toFixed(1)} km`;
       if (d < min) { min = d; nearest = b; nearestLink = b.link; }
     });
     document.querySelectorAll('.bcard').forEach(c => c.classList.remove('nearest'));
     document.getElementById(`branch-${nearest.id}`)?.classList.add('nearest');
     document.getElementById('main-visit-btn').innerHTML = `<i class="fa-solid fa-diamond-turn-right"></i> Directions to ${nearest.name} (${min.toFixed(1)} km)`;
     document.getElementById('dock-btn-text').textContent = nearest.name;
-    status.innerHTML = `<i class="fa-solid fa-circle-check ic-action"></i> <b>${nearest.name} Branch</b> is nearest (${min.toFixed(1)} km)`;
+    status.innerHTML = `<i class="fa-solid fa-circle-check ic-action"></i> Nearest: <b>${nearest.name}</b> (${min.toFixed(1)} km)`;
   }, () => {
-    status.innerHTML = '<i class="fa-solid fa-location-dot"></i> Showing all 5 centers · Main hub: <b>Nandigama</b>';
+    status.innerHTML = '<i class="fa-solid fa-location-dot"></i> Main hub: <b>Nandigama</b>';
     if (notify) showToast('Enable location access to calculate distance.');
   }, { timeout: 6000 });
 }
@@ -1359,14 +1204,14 @@ function findNearest(notify = false) {
 function visitNearest() { window.open(nearestLink, '_blank', 'noopener,noreferrer'); }
 document.getElementById('locateBtn').addEventListener('click', () => findNearest(true));
 
-// Franchise / Advisory modal
+// Advisory modal
 const consultOverlay = document.getElementById('consultOverlay');
 const consultForm = document.getElementById('consultForm');
 const cName = document.getElementById('cName');
 const cRegion = document.getElementById('cRegion');
 const cNote = document.getElementById('cNote');
 
-cRegion.innerHTML = [...BRANCHES.map(b => `<option value="${b.id}">${b.name} Branch (${b.state.split(' ')[0]})</option>`), `<option value="other">Other City / Remote Advisory</option>`].join('');
+cRegion.innerHTML = [...BRANCHES.map(b => `<option value="${b.id}">${b.name} (${b.state.split(' ')[0]})</option>`), `<option value="other">Other City</option>`].join('');
 
 function openAdvisory() {
   consultOverlay.classList.add('open');
@@ -1388,8 +1233,8 @@ function dispatchAdvisory(channel) {
   const name = cName.value.trim();
   const region = cRegion.options[cRegion.selectedIndex]?.text || '';
   const note = cNote.value.trim();
-  const subject = `Franchise / Hospital Advisory — ${name}`;
-  const text = `Hello Dr. Shiva Kolli, I am reaching out on behalf of ${name} regarding a Newtons hospital franchise / HMS & advisory partnership (${region}).${note ? ' Note: ' + note : ''}`;
+  const subject = `Partnership Inquiry — ${name}`;
+  const text = `Hello Dr. Shiva Kolli, I am reaching out on behalf of ${name} regarding a Newtons franchise / HMS advisory (${region}).${note ? ' Note: ' + note : ''}`;
   if (channel === 'whatsapp') {
     window.open(`https://wa.me/${CONTACT.waNumber}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
   } else {
@@ -1400,7 +1245,6 @@ function dispatchAdvisory(channel) {
 consultForm.addEventListener('submit', e => { e.preventDefault(); dispatchAdvisory('whatsapp'); });
 document.getElementById('sendEmail').addEventListener('click', () => dispatchAdvisory('email'));
 
-// Init
 document.getElementById('yr').textContent = new Date().getFullYear();
 findNearest(false);
 </script>
